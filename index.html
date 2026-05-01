@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ทริปพัทยา</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Noto+Sans+Thai:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="logo.png">
+</head>
+<body>
+  <div class="sea-shell" aria-hidden="true">
+    <span class="wave wave-one"></span>
+    <span class="wave wave-two"></span>
+    <span class="glow glow-a"></span>
+    <span class="glow glow-b"></span>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Ocean Villa Select">
+      <span class="brand-mark"><img src="logo.png" alt="Ocean Villa Select" style="height:40px;"></span>
+      <span>
+        <strong>Pattaya Trip</strong>
+        <small>เลือกที่พัก</small>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="เมนูหลัก">
+      <a href="#stays">บ้านพัก</a>
+      <a href="#featured">แนะนำ</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="list-section" id="stays" aria-labelledby="list-title">
+      <div class="list-head">
+        <div>
+          <h2 id="list-title">ที่พักทั้งหมด</h2>
+          <p>-- รายการ</p>
+        </div>
+        <div class="controls" aria-label="ตัวเลือกการเรียงและมุมมอง">
+          <div class="sort-pill" role="group" aria-label="เรียงราคา">
+            <button type="button">ราคาต่ำ</button>
+            <button type="button">ราคาสูง</button>
+          </div>
+          <button class="icon-button active" type="button" aria-label="มุมมองตาราง" data-view="grid">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4V4Zm10 0h6v6h-6V4ZM4 14h6v6H4v-6Zm10 0h6v6h-6v-6Z"/></svg>
+          </button>
+          <button class="icon-button" type="button" aria-label="มุมมองรายการ" data-view="list">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14v2H5V7Zm0 4h14v2H5v-2Zm0 4h14v2H5v-2Z"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="villa-grid" id="villaGrid">
+        <!-- Add more cards by copying only one article card. Do not copy this villa-grid wrapper. -->
+        <article class="villa-card">
+          <div class="photo-wrap"
+            data-img-1="https://poolvillakp-pattaya.com/wp-content/uploads/2026/01/LINE_ALBUM_9_260124_41.jpg"
+            data-img-2="https://poolvillakp-pattaya.com/wp-content/uploads/2026/01/LINE_ALBUM_9_260124_13.jpg"
+            data-img-3="https://poolvillakp-pattaya.com/wp-content/uploads/2026/01/LINE_ALBUM_9_260124_19.jpg"
+            data-img-4="https://poolvillakp-pattaya.com/wp-content/uploads/2026/01/LINE_ALBUM_9_260124_62.jpg"
+            data-img-5="https://poolvillakp-pattaya.com/wp-content/uploads/2026/01/LINE_ALBUM_9_260124_22.jpg">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=85" alt="บ้านพักพร้อมสระว่ายน้ำกลางคืน">
+            <span class="place-tag">พัทยา</span>
+            <button class="slide prev" type="button" aria-label="รูปก่อนหน้า">
+              <svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button class="slide next" type="button" aria-label="รูปถัดไป">
+              <svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+          <div class="villa-body">
+            <button class="heart" type="button" aria-label="บันทึก CITY-401">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.2-9.1C.9 8.1 3.1 4.5 7.1 4.5c2 0 3.6 1.1 4.9 2.7 1.3-1.6 2.9-2.7 4.9-2.7 4 0 6.2 3.6 4.3 7.4C19 16.4 12 21 12 21Z"/></svg>
+            </button>
+            <h3>Celuna Pool Villa</h3>
+            <strong>หาดนาจอมเทียน-ห้วยใหญ่</strong>
+            <p>วันเสาร์ <span>฿ 18,900 / 18 คน</span></p>
+            <p>วันอาทิตย์ <span>฿ 9,900 / 18 คน</span></p>
+            <p>เสริมท่านละ <span>฿ 500 / 1 คน</span></p>
+            <ul> 
+              <li><svg viewBox="0 0 24 24"><path d="M4 10 12 4l8 6v10h-5v-6H9v6H4V10Z"/></svg>สูงสุด 24</li>
+              <li><svg viewBox="0 0 24 24"><path d="M4 11h16v8h-2v-2H6v2H4v-8Zm3-6h4a3 3 0 0 1 3 3v2H7V5Zm8 3a3 3 0 0 1 3-3h3v5h-6V8Z"/></svg>6</li>
+              <li><svg viewBox="0 0 24 24"><path d="M7 4a3 3 0 0 1 6 0v6h7v4a6 6 0 0 1-5 5.9V22H9v-2.1A6 6 0 0 1 4 14v-4h7V4a1 1 0 0 0-2 0v1H7V4Z"/></svg>6</li>
+              <li><svg viewBox="0 0 24 24"><path d="M3 17c2 0 2-1 4-1s2 1 4 1 2-1 4-1 2 1 4 1 2-1 2-1M4 13c2.8-4.5 7-6.5 13-6l-2 3 4 1c-4.7.2-8.7 1.2-15 2Zm2 7h12"/></svg>ห่างทะเล 5.6 กม.</li>
+            </ul>
+            <a class="more-link"
+              href="https://www.pattayapartypoolvilla.com/1229/9"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="ดูเพิ่มเติม Celuna Pool Villa">
+              ดูเพิ่มเติม
+            </a>
+          </div>
+        </article>
+
+        <article class="villa-card">
+          <div class="photo-wrap"
+            data-img-1="https://baanpoolvillas.com/wp-content/uploads/2025/06/20250524142525_SlNGJfMrTE-1024x767.webp"
+            data-img-2="https://baanpoolvillas.com/wp-content/uploads/2025/06/20250524142822_keDkfEXJRs-1024x768.webp"
+            data-img-3="https://baanpoolvillas.com/wp-content/uploads/2025/06/20250524142940_wuu8sVZhPy-1024x768.webp"
+            data-img-4="https://baanpoolvillas.com/wp-content/uploads/2025/06/20250524142853_ng3T2K8tad-1024x768.webp"
+            data-img-5="https://baanpoolvillas.com/wp-content/uploads/2025/06/20250524142525_SlNGJfMrTE-1024x767.webp">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=85" alt="บ้านพักพร้อมสระว่ายน้ำกลางคืน">
+            <span class="place-tag">พัทยา</span>
+            <button class="slide prev" type="button" aria-label="รูปก่อนหน้า">
+              <svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button class="slide next" type="button" aria-label="รูปถัดไป">
+              <svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+          <div class="villa-body">
+            <button class="heart" type="button" aria-label="บันทึก CITY-401">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.2-9.1C.9 8.1 3.1 4.5 7.1 4.5c2 0 3.6 1.1 4.9 2.7 1.3-1.6 2.9-2.7 4.9-2.7 4 0 6.2 3.6 4.3 7.4C19 16.4 12 21 12 21Z"/></svg>
+            </button>
+            <h3>Glass House A6</h3>
+            <strong>หาดนาจอมเทียน-ห้วยใหญ่</strong>
+            <p>วันเสาร์ <span>฿ 16,900 / 20 คน</span></p>
+            <p>วันอาทิตย์ <span>฿ 8,900 / 20 คน</span></p>
+            <p>เสริมท่านละ <span>฿ 500 / 1 คน</span></p>
+            <ul> 
+              <li><svg viewBox="0 0 24 24"><path d="M4 10 12 4l8 6v10h-5v-6H9v6H4V10Z"/></svg>สูงสุด 30</li>
+              <li><svg viewBox="0 0 24 24"><path d="M4 11h16v8h-2v-2H6v2H4v-8Zm3-6h4a3 3 0 0 1 3 3v2H7V5Zm8 3a3 3 0 0 1 3-3h3v5h-6V8Z"/></svg>6</li>
+              <li><svg viewBox="0 0 24 24"><path d="M7 4a3 3 0 0 1 6 0v6h7v4a6 6 0 0 1-5 5.9V22H9v-2.1A6 6 0 0 1 4 14v-4h7V4a1 1 0 0 0-2 0v1H7V4Z"/></svg>7</li>
+              <li><svg viewBox="0 0 24 24"><path d="M3 17c2 0 2-1 4-1s2 1 4 1 2-1 4-1 2 1 4 1 2-1 2-1M4 13c2.8-4.5 7-6.5 13-6l-2 3 4 1c-4.7.2-8.7 1.2-15 2Zm2 7h12"/></svg>ห่างทะเล 7.1 กม.</li>
+            </ul>
+            <a class="more-link"
+              href="https://www.pattayapartypoolvilla.com/1229/58"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="ดูเพิ่มเติม Celuna Pool Villa">
+              ดูเพิ่มเติม
+            </a>
+          </div>
+        </article>
+
+        <article class="villa-card">
+          <div class="photo-wrap"
+            data-img-1="https://baanpartypoolvilla.com/wp-content/uploads/2022/06/loft-h-2.jpg"
+            data-img-2="https://baanpartypoolvilla.com/wp-content/uploads/2022/06/loft-h-3.jpg"
+            data-img-3="https://baanpartypoolvilla.com/wp-content/uploads/2022/06/loft-h-4.jpg"
+            data-img-4="https://baanpartypoolvilla.com/wp-content/uploads/2022/06/loft-h-6.jpg"
+            data-img-5="https://baanpartypoolvilla.com/wp-content/uploads/2022/06/loft-h-7.jpg">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=85" alt="บ้านพักพร้อมสระว่ายน้ำกลางคืน">
+            <span class="place-tag">พัทยา</span>
+            <button class="slide prev" type="button" aria-label="รูปก่อนหน้า">
+              <svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button class="slide next" type="button" aria-label="รูปถัดไป">
+              <svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+          <div class="villa-body">
+            <button class="heart" type="button" aria-label="บันทึก CITY-401">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.2-9.1C.9 8.1 3.1 4.5 7.1 4.5c2 0 3.6 1.1 4.9 2.7 1.3-1.6 2.9-2.7 4.9-2.7 4 0 6.2 3.6 4.3 7.4C19 16.4 12 21 12 21Z"/></svg>
+            </button>
+            <h3>Loft House 6A</h3>
+            <strong>หาดนาจอมเทียน-ห้วยใหญ่</strong>
+            <p>วันเสาร์ <span>฿ 16,900 / 20 คน</span></p>
+            <p>วันอาทิตย์ <span>฿ 8,900 / 20 คน</span></p>
+            <p>เสริมท่านละ <span>฿ 500 / 1 คน</span></p>
+            <ul> 
+              <li><svg viewBox="0 0 24 24"><path d="M4 10 12 4l8 6v10h-5v-6H9v6H4V10Z"/></svg>สูงสุด 30</li>
+              <li><svg viewBox="0 0 24 24"><path d="M4 11h16v8h-2v-2H6v2H4v-8Zm3-6h4a3 3 0 0 1 3 3v2H7V5Zm8 3a3 3 0 0 1 3-3h3v5h-6V8Z"/></svg>6</li>
+              <li><svg viewBox="0 0 24 24"><path d="M7 4a3 3 0 0 1 6 0v6h7v4a6 6 0 0 1-5 5.9V22H9v-2.1A6 6 0 0 1 4 14v-4h7V4a1 1 0 0 0-2 0v1H7V4Z"/></svg>7</li>
+              <li><svg viewBox="0 0 24 24"><path d="M3 17c2 0 2-1 4-1s2 1 4 1 2-1 4-1 2 1 4 1 2-1 2-1M4 13c2.8-4.5 7-6.5 13-6l-2 3 4 1c-4.7.2-8.7 1.2-15 2Zm2 7h12"/></svg>ห่างทะเล 7.1 กม.</li>
+            </ul>
+            <a class="more-link"
+              href="https://www.pattayapartypoolvilla.com/1229/141"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="ดูเพิ่มเติม Celuna Pool Villa">
+              ดูเพิ่มเติม
+            </a>
+          </div>
+        </article>
+
+        <article class="villa-card">
+          <div class="photo-wrap"
+            data-img-1="https://www.poolvilla-pattaya.com/wp-content/uploads/2023/07/LINE_ALBUM_Deluxe_230509_77-1024x683.webp"
+            data-img-2="https://www.poolvilla-pattaya.com/wp-content/uploads/2023/07/LINE_ALBUM_Deluxe_230509_47-jpg.webp"
+            data-img-3="https://www.poolvilla-pattaya.com/wp-content/uploads/2023/07/LINE_ALBUM_Deluxe_230509_2-jpg.webp"
+            data-img-4="https://www.poolvilla-pattaya.com/wp-content/uploads/2023/07/LINE_ALBUM_Deluxe_230509_4-jpg.webp"
+            data-img-5="https://www.poolvilla-pattaya.com/wp-content/uploads/2023/07/LINE_ALBUM_Deluxe_230509_6-jpg.webp">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=85" alt="บ้านพักพร้อมสระว่ายน้ำกลางคืน">
+            <span class="place-tag">พัทยา</span>
+            <button class="slide prev" type="button" aria-label="รูปก่อนหน้า">
+              <svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button class="slide next" type="button" aria-label="รูปถัดไป">
+              <svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+          <div class="villa-body">
+            <button class="heart" type="button" aria-label="บันทึก CITY-401">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.2-9.1C.9 8.1 3.1 4.5 7.1 4.5c2 0 3.6 1.1 4.9 2.7 1.3-1.6 2.9-2.7 4.9-2.7 4 0 6.2 3.6 4.3 7.4C19 16.4 12 21 12 21Z"/></svg>
+            </button>
+            <h3>Deluxe pool villa</h3>
+            <strong>หาดกระทิงลาย</strong>
+            <p>วันเสาร์ <span>฿ 18,900 / 15 คน</span></p>
+            <p>วันอาทิตย์ <span>฿ 8,900 / 15 คน</span></p>
+            <p>เสริมท่านละ <span>฿ 500 / 1 คน</span></p>
+            <ul> 
+              <li><svg viewBox="0 0 24 24"><path d="M4 10 12 4l8 6v10h-5v-6H9v6H4V10Z"/></svg>สูงสุด 30</li>
+              <li><svg viewBox="0 0 24 24"><path d="M4 11h16v8h-2v-2H6v2H4v-8Zm3-6h4a3 3 0 0 1 3 3v2H7V5Zm8 3a3 3 0 0 1 3-3h3v5h-6V8Z"/></svg>6</li>
+              <li><svg viewBox="0 0 24 24"><path d="M7 4a3 3 0 0 1 6 0v6h7v4a6 6 0 0 1-5 5.9V22H9v-2.1A6 6 0 0 1 4 14v-4h7V4a1 1 0 0 0-2 0v1H7V4Z"/></svg>4</li>
+              <li><svg viewBox="0 0 24 24"><path d="M3 17c2 0 2-1 4-1s2 1 4 1 2-1 4-1 2 1 4 1 2-1 2-1M4 13c2.8-4.5 7-6.5 13-6l-2 3 4 1c-4.7.2-8.7 1.2-15 2Zm2 7h12"/></svg>ห่างทะเล 7.5 กม.</li>
+            </ul>
+            <a class="more-link"
+              href="https://www.pattayapartypoolvilla.com/1229/254"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="ดูเพิ่มเติม Celuna Pool Villa">
+              ดูเพิ่มเติม
+            </a>
+          </div>
+        </article>
+
+        <article class="villa-card">
+          <div class="photo-wrap"
+            data-img-1="https://www.poolvilla-pattaya.com/wp-content/uploads/2023/09/LINE_ALBUM_Green-View-Poolvilla.-Update-V.1_%E0%B9%92%E0%B9%93%E0%B9%90%E0%B9%99%E0%B9%90%E0%B9%97_60-1-1024x682.webp"
+            data-img-2="https://www.poolvilla-pattaya.com/wp-content/uploads/2023/09/LINE_ALBUM_Green-View-Poolvilla.-Update-V.1_%E0%B9%92%E0%B9%93%E0%B9%90%E0%B9%99%E0%B9%90%E0%B9%97_53-1-jpg.webp"
+            data-img-3="https://www.poolvilla-pattaya.com/wp-content/uploads/2023/09/LINE_ALBUM_Green-View-Poolvilla.-Update-V.1_%E0%B9%92%E0%B9%93%E0%B9%90%E0%B9%99%E0%B9%90%E0%B9%97_12-jpg.webp"
+            data-img-4="https://www.poolvilla-pattaya.com/wp-content/uploads/2023/09/LINE_ALBUM_Green-View-Poolvilla.-Update-V.1_%E0%B9%92%E0%B9%93%E0%B9%90%E0%B9%99%E0%B9%90%E0%B9%97_38-jpg.webp"
+            data-img-5="https://www.poolvilla-pattaya.com/wp-content/uploads/2023/09/LINE_ALBUM_Green-View-Poolvilla.-Update-V.1_%E0%B9%92%E0%B9%93%E0%B9%90%E0%B9%99%E0%B9%90%E0%B9%97_85-jpg.webp">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=85" alt="บ้านพักพร้อมสระว่ายน้ำกลางคืน">
+            <span class="place-tag">พัทยา</span>
+            <button class="slide prev" type="button" aria-label="รูปก่อนหน้า">
+              <svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button class="slide next" type="button" aria-label="รูปถัดไป">
+              <svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+          <div class="villa-body">
+            <button class="heart" type="button" aria-label="บันทึก CITY-401">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.2-9.1C.9 8.1 3.1 4.5 7.1 4.5c2 0 3.6 1.1 4.9 2.7 1.3-1.6 2.9-2.7 4.9-2.7 4 0 6.2 3.6 4.3 7.4C19 16.4 12 21 12 21Z"/></svg>
+            </button>
+            <h3>Green View</h3>
+            <strong>ตรงข้ามหาดนาจอมเทียน</strong>
+            <p>วันเสาร์ <span>฿ 17,900 / 16 คน</span></p>
+            <p>วันอาทิตย์ <span>฿ 7,900 / 16 คน</span></p>
+            <p>เสริมท่านละ <span>฿ 500 / 1 คน</span></p>
+            <ul> 
+              <li><svg viewBox="0 0 24 24"><path d="M4 10 12 4l8 6v10h-5v-6H9v6H4V10Z"/></svg>สูงสุด 25</li>
+              <li><svg viewBox="0 0 24 24"><path d="M4 11h16v8h-2v-2H6v2H4v-8Zm3-6h4a3 3 0 0 1 3 3v2H7V5Zm8 3a3 3 0 0 1 3-3h3v5h-6V8Z"/></svg>6</li>
+              <li><svg viewBox="0 0 24 24"><path d="M7 4a3 3 0 0 1 6 0v6h7v4a6 6 0 0 1-5 5.9V22H9v-2.1A6 6 0 0 1 4 14v-4h7V4a1 1 0 0 0-2 0v1H7V4Z"/></svg>5</li>
+              <li><svg viewBox="0 0 24 24"><path d="M3 17c2 0 2-1 4-1s2 1 4 1 2-1 4-1 2 1 4 1 2-1 2-1M4 13c2.8-4.5 7-6.5 13-6l-2 3 4 1c-4.7.2-8.7 1.2-15 2Zm2 7h12"/></svg>ห่างทะเล 11.6 กม.</li>
+            </ul>
+            <a class="more-link"
+              href="https://www.pattayapartypoolvilla.com/1229/1802"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="ดูเพิ่มเติม Celuna Pool Villa">
+              ดูเพิ่มเติม
+            </a>
+          </div>
+        </article>
+
+        <article class="villa-card">
+          <div class="photo-wrap"
+            data-img-1="https://www.poolvilla-pattaya.com/wp-content/uploads/2025/07/LINE_ALBUM_Mercy_250702_111-1024x683.webp"
+            data-img-2="https://www.poolvilla-pattaya.com/wp-content/uploads/2025/07/LINE_ALBUM_Mercy_250702_89-jpg.webp"
+            data-img-3="https://www.poolvilla-pattaya.com/wp-content/uploads/2025/07/LINE_ALBUM_Mercy_250702_92-jpg.webp"
+            data-img-4="https://www.poolvilla-pattaya.com/wp-content/uploads/2025/07/LINE_ALBUM_Mercy_250702_1-jpg.webp"
+            data-img-5="https://www.poolvilla-pattaya.com/wp-content/uploads/2025/07/LINE_ALBUM_Mercy_250702_184-jpg.webp">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=85" alt="บ้านพักพร้อมสระว่ายน้ำกลางคืน">
+            <span class="place-tag">บ้านแนะนำ</span>
+            <button class="slide prev" type="button" aria-label="รูปก่อนหน้า">
+              <svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button class="slide next" type="button" aria-label="รูปถัดไป">
+              <svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+          <div class="villa-body">
+            <button class="heart" type="button" aria-label="บันทึก CITY-401">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.2-9.1C.9 8.1 3.1 4.5 7.1 4.5c2 0 3.6 1.1 4.9 2.7 1.3-1.6 2.9-2.7 4.9-2.7 4 0 6.2 3.6 4.3 7.4C19 16.4 12 21 12 21Z"/></svg>
+            </button>
+            <h3>Mercy</h3>
+            <strong>ตรงข้ามหาดนาจอมเทียน</strong>
+            <p>วันเสาร์ <span>฿ 21,900 / 20 คน</span></p>
+            <p>วันอาทิตย์ <span>฿ 13,900 / 20 คน</span></p>
+            <p>เสริมท่านละ <span>฿ 500 / 1 คน</span></p>
+            <ul> 
+              <li><svg viewBox="0 0 24 24"><path d="M4 10 12 4l8 6v10h-5v-6H9v6H4V10Z"/></svg>สูงสุด 30</li>
+              <li><svg viewBox="0 0 24 24"><path d="M4 11h16v8h-2v-2H6v2H4v-8Zm3-6h4a3 3 0 0 1 3 3v2H7V5Zm8 3a3 3 0 0 1 3-3h3v5h-6V8Z"/></svg>6</li>
+              <li><svg viewBox="0 0 24 24"><path d="M7 4a3 3 0 0 1 6 0v6h7v4a6 6 0 0 1-5 5.9V22H9v-2.1A6 6 0 0 1 4 14v-4h7V4a1 1 0 0 0-2 0v1H7V4Z"/></svg>6</li>
+              <li><svg viewBox="0 0 24 24"><path d="M3 17c2 0 2-1 4-1s2 1 4 1 2-1 4-1 2 1 4 1 2-1 2-1M4 13c2.8-4.5 7-6.5 13-6l-2 3 4 1c-4.7.2-8.7 1.2-15 2Zm2 7h12"/></svg>ห่างทะเล 5.5 กม.</li>
+            </ul>
+            <a class="more-link"
+              href="https://www.pattayapartypoolvilla.com/1229/2676"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="ดูเพิ่มเติม Celuna Pool Villa">
+              ดูเพิ่มเติม
+            </a>
+          </div>
+        </article>
+
+        <article class="villa-card">
+          <div class="photo-wrap"
+            data-img-1="https://cf.bstatic.com/xdata/images/hotel/max1024x768/819814166.jpg?k=3b37729f807c3c3ec65f844a4c6b42f43babaa7f05fbca921d9e1fff7a445166&o="
+            data-img-2="https://cf.bstatic.com/xdata/images/hotel/max1024x768/819814750.jpg?k=a6df7f30b43f93fe7025a74dfff387606ae234396fae90470f18d9d5b8406e5e&o="
+            data-img-3="https://cf.bstatic.com/xdata/images/hotel/max1024x768/819806695.jpg?k=954d861258151bca4e79d9e5e5128a767fc142683a0f9a622f355a9652a4358f&o="
+            data-img-4="https://cf.bstatic.com/xdata/images/hotel/max1024x768/819806680.jpg?k=dd5c3c148b83381a997911469df308f9d6bac3764907623868971024079442db&o="
+            data-img-5="https://cf.bstatic.com/xdata/images/hotel/max1024x768/819814797.jpg?k=d900f653a8eb213655614149818490484a50b266b3feeb9cb02436fe2156e61d&o=">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=85" alt="บ้านพักพร้อมสระว่ายน้ำกลางคืน">
+            <span class="place-tag">บ้านแนะนำ</span>
+            <button class="slide prev" type="button" aria-label="รูปก่อนหน้า">
+              <svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button class="slide next" type="button" aria-label="รูปถัดไป">
+              <svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+          <div class="villa-body">
+            <button class="heart" type="button" aria-label="บันทึก CITY-401">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.2-9.1C.9 8.1 3.1 4.5 7.1 4.5c2 0 3.6 1.1 4.9 2.7 1.3-1.6 2.9-2.7 4.9-2.7 4 0 6.2 3.6 4.3 7.4C19 16.4 12 21 12 21Z"/></svg>
+            </button>
+            <h3>Mushroom poolvilla</h3>
+            <strong>ตรงข้ามหาดบ้านอำเภอ</strong>
+            <p>วันเสาร์ <span>฿ 21,900 / 23 คน</span></p>
+            <p>วันอาทิตย์ <span>฿ 14,900 / 23 คน</span></p>
+            <p>เสริมท่านละ <span>฿ 500 / 1 คน</span></p>
+            <ul> 
+              <li><svg viewBox="0 0 24 24"><path d="M4 10 12 4l8 6v10h-5v-6H9v6H4V10Z"/></svg>สูงสุด 30</li>
+              <li><svg viewBox="0 0 24 24"><path d="M4 11h16v8h-2v-2H6v2H4v-8Zm3-6h4a3 3 0 0 1 3 3v2H7V5Zm8 3a3 3 0 0 1 3-3h3v5h-6V8Z"/></svg>6</li>
+              <li><svg viewBox="0 0 24 24"><path d="M7 4a3 3 0 0 1 6 0v6h7v4a6 6 0 0 1-5 5.9V22H9v-2.1A6 6 0 0 1 4 14v-4h7V4a1 1 0 0 0-2 0v1H7V4Z"/></svg>5</li>
+              <li><svg viewBox="0 0 24 24"><path d="M3 17c2 0 2-1 4-1s2 1 4 1 2-1 4-1 2 1 4 1 2-1 2-1M4 13c2.8-4.5 7-6.5 13-6l-2 3 4 1c-4.7.2-8.7 1.2-15 2Zm2 7h12"/></svg>ห่างทะเล 7.9 กม.</li>
+            </ul>
+            <a class="more-link"
+              href="https://www.pattayapartypoolvilla.com/1229/2842"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="ดูเพิ่มเติม Celuna Pool Villa">
+              ดูเพิ่มเติม
+            </a>
+          </div>
+        </article>
+
+        <article class="villa-card">
+          <div class="photo-wrap"
+            data-img-1="https://scontent.futp1-1.fna.fbcdn.net/v/t39.30808-6/576014412_825486780240179_5081342296458830708_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeG5X6h9nfyrYcjoETHESkUKo5F3nrrdXkGjkXeeut1eQVD_nLLaZqqlnuuNTkeGqHSqDscApPWniDwQQ9eU0qn-&_nc_ohc=K8OkQ3ytP5IQ7kNvwF3BjL8&_nc_oc=Adrk0Ro5oLkbe0u5ReZkyR-qWaWNHBU5kMBjcMmlAwhHqVPa2rjBbVYgVEyhIBIzN2Bz_WW4cGkP3XMpJyqKiivM&_nc_zt=23&_nc_ht=scontent.futp1-1.fna&_nc_gid=fNbMwrrrEqSbza4hi4vLjw&_nc_ss=7b2a8&oh=00_Af5mS6u_Nizp67-a8ZkuJwtn9LLRq3NTeO0G3slSSPG97w&oe=69FA3117"
+            data-img-2="https://scontent.futp1-2.fna.fbcdn.net/v/t39.30808-6/575133472_825486213573569_3505964866922254290_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeEtuWXsGD5U6swaQYpk3jmTUduq75q-C_VR26rvmr4L9ev3Jue3TayrHYib91DE5b8Q15AFKFJgXDEjJ0A7f7I_&_nc_ohc=DZ5GP7NaQOEQ7kNvwEr66D0&_nc_oc=Adr5XzWcPTK-x0WznopZtZ7kRLvZ-uwnKBx9G60DQFjl5TFmIbOKkAHdNjfADe8V8pBLRr02ogstjRPjNA3A0AQJ&_nc_zt=23&_nc_ht=scontent.futp1-2.fna&_nc_gid=KvhkC9URsA18iLkULkmlmw&_nc_ss=7b2a8&oh=00_Af4LZg4vbxtZMEgVHEEnDEJGLlSQrUJqemUCb9hr-n7eyQ&oe=69FA084E"
+            data-img-3="https://scontent.futp1-2.fna.fbcdn.net/v/t39.30808-6/577053841_825486660240191_3062344737625587905_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeESbrkS7jaEK9NJNhoADHHE8JKLLEwFTS7wkossTAVNLiC7zz88F249ymZhFxfBoxtMkHSN1iHW0JLoLZy3UUoO&_nc_ohc=XZZTdLkYACIQ7kNvwGN43_h&_nc_oc=Adr6uFDFDniLUFogOt9Qg2W08ndnItit_PKSx6X-vxFxgOfEDvk3UAnaT-Dlsjy2OD4FM3ySy5rHKEA5O8_8beto&_nc_zt=23&_nc_ht=scontent.futp1-2.fna&_nc_gid=xwfPWRkz_Wcidz77U0RUEA&_nc_ss=7b2a8&oh=00_Af66DylgijwAPsHBolu1VCxRSX5FqaVMUIqEvnDFe68_Rw&oe=69FA3B93"
+            data-img-4="https://scontent.futp1-2.fna.fbcdn.net/v/t39.30808-6/574246531_825486103573580_42081518466416841_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeE1TWMKpqOKM8pMbzR5U1rUo8GsNcCmEZOjwaw1wKYRk0aEUSw6ggYpeTh6Aa8yg-KPIIgtFRx-IglE6mqiFII-&_nc_ohc=oOr2bzMX8UEQ7kNvwETBBHH&_nc_oc=AdqVekmEhkKh6nuuAC3Oqg3Gm92-SOM7SNvW9HIY67LyQ8P3YjxdUT0td5OU0Qz04F0SLVXu_kHlJr30Ufi6B7EI&_nc_zt=23&_nc_ht=scontent.futp1-2.fna&_nc_gid=3bTz562zkUfC5bb_SHu8MA&_nc_ss=7b2a8&oh=00_Af4RHbyk-aYBkYPDzqGKF_5m65wMpz8EbzOOX4HhhA0JnA&oe=69FA1039"
+            data-img-5="https://scontent.futp1-1.fna.fbcdn.net/v/t39.30808-6/576116432_825485806906943_4397096926980240364_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeFmIK5t9LR7d3cnDmIGfJI0GTBflWvTOksZMF-Va9M6S8SkTV4Zi_3Q-zZUqJOKZ0NZkr98ML0ctV8r6gbLZZDZ&_nc_ohc=iV41enJ7-IcQ7kNvwEjUqdL&_nc_oc=AdpPT9q1qEK4xoLxgaVz8wzz9DeID6tQg2mtjqc2-9YaGAkTUy3V6niUhPME3MWWlQpQFvoj5m-VeKgeofjGZYSD&_nc_zt=23&_nc_ht=scontent.futp1-1.fna&_nc_gid=B2kO2qMlpVimD3p4n8BPrQ&_nc_ss=7b2a8&oh=00_Af4PXzWM4Jyp7uXIzd43njAu7IzW_TQ84Z9OaDTrKO7Uqg&oe=69FA2CAD">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=85" alt="บ้านพักพร้อมสระว่ายน้ำกลางคืน">
+            <span class="place-tag">พัทยา</span>
+            <button class="slide prev" type="button" aria-label="รูปก่อนหน้า">
+              <svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button class="slide next" type="button" aria-label="รูปถัดไป">
+              <svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+          <div class="villa-body">
+            <button class="heart" type="button" aria-label="บันทึก CITY-401">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.2-9.1C.9 8.1 3.1 4.5 7.1 4.5c2 0 3.6 1.1 4.9 2.7 1.3-1.6 2.9-2.7 4.9-2.7 4 0 6.2 3.6 4.3 7.4C19 16.4 12 21 12 21Z"/></svg>
+            </button>
+            <h3>Walter's House</h3>
+            <strong>ตรงข้ามหาดนาจอมเทียน</strong>
+            <p>วันเสาร์ <span>฿ 17,900 / 16 คน</span></p>
+            <p>วันอาทิตย์ <span>฿ 10,900 / 16 คน</span></p>
+            <p>เสริมท่านละ <span>฿ 500 / 1 คน</span></p>
+            <ul> 
+              <li><svg viewBox="0 0 24 24"><path d="M4 10 12 4l8 6v10h-5v-6H9v6H4V10Z"/></svg>สูงสุด 25</li>
+              <li><svg viewBox="0 0 24 24"><path d="M4 11h16v8h-2v-2H6v2H4v-8Zm3-6h4a3 3 0 0 1 3 3v2H7V5Zm8 3a3 3 0 0 1 3-3h3v5h-6V8Z"/></svg>6</li>
+              <li><svg viewBox="0 0 24 24"><path d="M7 4a3 3 0 0 1 6 0v6h7v4a6 6 0 0 1-5 5.9V22H9v-2.1A6 6 0 0 1 4 14v-4h7V4a1 1 0 0 0-2 0v1H7V4Z"/></svg>5</li>
+              <li><svg viewBox="0 0 24 24"><path d="M3 17c2 0 2-1 4-1s2 1 4 1 2-1 4-1 2 1 4 1 2-1 2-1M4 13c2.8-4.5 7-6.5 13-6l-2 3 4 1c-4.7.2-8.7 1.2-15 2Zm2 7h12"/></svg>ห่างทะเล 5.5 กม.</li>
+            </ul>
+            <a class="more-link"
+              href="https://www.pattayapartypoolvilla.com/1229/2882s"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="ดูเพิ่มเติม Celuna Pool Villa">
+              ดูเพิ่มเติม
+            </a>
+          </div>
+        </article>
+
+        <article class="villa-card">
+          <div class="photo-wrap"
+            data-img-1="https://scontent.futp1-2.fna.fbcdn.net/v/t39.30808-6/668595372_1424508786372172_2699004802909297869_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeGp6Cbe1B4V2-CJVCWqsFPPxsEcvQz3c0DGwRy9DPdzQB-R5kr3GacTdw51J3908wCQpdC-6sxWS96n6rwU4Hs3&_nc_ohc=cwyrMDm0_OUQ7kNvwEIw1uv&_nc_oc=AdqAsYvGXre-yL4wiIgC6DzXtHl0BGQFkiQPOudvPV62HNBr3BifCVAv977jhIZIIsBv2zz-rH-aHbHVZxoYBsux&_nc_zt=23&_nc_ht=scontent.futp1-2.fna&_nc_gid=fQEGzxMhvxSgsu_x5y-8Xw&_nc_ss=7b2a8&oh=00_Af6_iKIfJDzKB2RnpXd4X0UVatP0i1w76ePwjv15cfWP5Q&oe=69FA0A7F"
+            data-img-2="https://scontent.futp1-2.fna.fbcdn.net/v/t39.30808-6/669563508_1424504896372561_3153549607966281_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeEp5kF-sUAeRYtjyjMrG9TlL5bMMis9MdIvlswyKz0x0p17abqrqAVzz-11GgqBhC183ie7Tq3SdXgwluEJz5iR&_nc_ohc=SrmolXqnjtkQ7kNvwElHNXo&_nc_oc=AdrQU9paUXd4bjgsE4GSbQdKN-v8bTZXtV_9LVnZz4kaA2do1zK83KHS9AkY_rEUYKpJr22VqEp6IzDVtdI9jn2T&_nc_zt=23&_nc_ht=scontent.futp1-2.fna&_nc_gid=kA8GRPZelAtuQa9e6RRuZQ&_nc_ss=7b2a8&oh=00_Af6Exx8SUKkxfPi4hOQQ-l-hfgYg1Rg7vs0Kue5axvBNpQ&oe=69FA334E"
+            data-img-3="https://scontent.futp1-2.fna.fbcdn.net/v/t39.30808-6/670946347_1424504503039267_5440029546904993328_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=110&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeE5TT7njHUDDyHMWsNt5jUkn-0sLHlFFfaf7SwseUUV9vc7nzyTUHWnigx1oC2E062Bd_p0J8aNWT3ep3WtScS7&_nc_ohc=Ji3k311xH7kQ7kNvwFnTEx7&_nc_oc=AdpyH0xOsv7k-D2vuj7g7iXiUItHAepChuujxgGtHhGr5CokYotbWjmkQnd1-SVLAnyYCRJMPoznchPyTPcY7pzI&_nc_zt=23&_nc_ht=scontent.futp1-2.fna&_nc_gid=EyVdwBW4RhFE-bIqU_in_w&_nc_ss=7b2a8&oh=00_Af4l0yUh2Dh-JDnjMIMaqc61Ckq2Qfm-usZlfG8Mxvs4nw&oe=69FA1892"
+            data-img-4="https://scontent.futp1-1.fna.fbcdn.net/v/t39.30808-6/667820674_1424508559705528_7678672423137419830_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeGj_ozfSeKQz9Fr2gPfXGLvAQ-yWsLQWXwBD7JawtBZfIOAdKmhAjvho_DRLyzq_K736C_9N7YiwGzIeV5wU1oj&_nc_ohc=s8mGmWzhU8IQ7kNvwGSQH8S&_nc_oc=AdqmEiuSJLvax0K-HfhAcVK9EFwr0esCb2NYEK1PYg3EgVZM37-DiZw8mvM3qO8dRk1ikLs4vRkoGMeMD24Ub5Pa&_nc_zt=23&_nc_ht=scontent.futp1-1.fna&_nc_gid=nqRF-Ro7LeKrFsCjiuLC4w&_nc_ss=7b2a8&oh=00_Af4hF-uUmRwEPOycTwqZTnUDknNulImVpsxxbs-8N8Zr7A&oe=69FA2EE6"
+            data-img-5="https://scontent.futp1-1.fna.fbcdn.net/v/t39.30808-6/668470788_1424508779705506_7018543801125958522_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeHq_pcms16Jg5z9Qa1xS9TpK-DW-vx4aN0r4Nb6_Hho3fZBondK6c6Lr_LJcmnzS3S8zB2QgYTeCl4fx_dcfKmg&_nc_ohc=yy17qZWtSfoQ7kNvwHOPKix&_nc_oc=AdpvlBXYNncoXoPPSbvmAgDWP3RfOMEvOTvh9SBxy_PoyxikjZV3HCMtgtl0EnbSEDiWGLvsNeqLVSDZv9GKcPTC&_nc_zt=23&_nc_ht=scontent.futp1-1.fna&_nc_gid=NV8401z0_SNuQKlWIQFQNg&_nc_ss=7b2a8&oh=00_Af6GQ21S_6cA6cKric1vyJIENFyUEe6ti1dcrwCSwymtYw&oe=69FA10F9">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=85" alt="บ้านพักพร้อมสระว่ายน้ำกลางคืน">
+            <span class="place-tag">ราคาดี</span>
+            <button class="slide prev" type="button" aria-label="รูปก่อนหน้า">
+              <svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button class="slide next" type="button" aria-label="รูปถัดไป">
+              <svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+          <div class="villa-body">
+            <button class="heart" type="button" aria-label="บันทึก CITY-401">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.2-9.1C.9 8.1 3.1 4.5 7.1 4.5c2 0 3.6 1.1 4.9 2.7 1.3-1.6 2.9-2.7 4.9-2.7 4 0 6.2 3.6 4.3 7.4C19 16.4 12 21 12 21Z"/></svg>
+            </button>
+            <h3>Heaven Hill Pool villa</h3>
+            <strong>ตรงข้ามหาดบางเสร่</strong>
+            <p>วันเสาร์ <span>฿ 16,900 / 24 คน</span></p>
+            <p>วันอาทิตย์ <span>฿ 12,900 / 24 คน</span></p>
+            <p>เสริมท่านละ <span>฿ 500 / 1 คน</span></p>
+            <ul> 
+              <li><svg viewBox="0 0 24 24"><path d="M4 10 12 4l8 6v10h-5v-6H9v6H4V10Z"/></svg>สูงสุด 30</li>
+              <li><svg viewBox="0 0 24 24"><path d="M4 11h16v8h-2v-2H6v2H4v-8Zm3-6h4a3 3 0 0 1 3 3v2H7V5Zm8 3a3 3 0 0 1 3-3h3v5h-6V8Z"/></svg>6</li>
+              <li><svg viewBox="0 0 24 24"><path d="M7 4a3 3 0 0 1 6 0v6h7v4a6 6 0 0 1-5 5.9V22H9v-2.1A6 6 0 0 1 4 14v-4h7V4a1 1 0 0 0-2 0v1H7V4Z"/></svg>7</li>
+              <li><svg viewBox="0 0 24 24"><path d="M3 17c2 0 2-1 4-1s2 1 4 1 2-1 4-1 2 1 4 1 2-1 2-1M4 13c2.8-4.5 7-6.5 13-6l-2 3 4 1c-4.7.2-8.7 1.2-15 2Zm2 7h12"/></svg>ห่างทะเล 3.9 กม.</li>
+            </ul>
+            <a class="more-link"
+              href="https://www.pattayapartypoolvilla.com/1229/3036"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="ดูเพิ่มเติม Celuna Pool Villa">
+              ดูเพิ่มเติม
+            </a>
+          </div>
+        </article>
+
+        <article class="villa-card">
+          <div class="photo-wrap"
+            data-img-1="https://poolvillaplus.sgp1.digitaloceanspaces.com/2025/06/20240918124606_IHgel4buip.jpg"
+            data-img-2="https://poolvillaplus.sgp1.digitaloceanspaces.com/2025/06/20240918124757_MXBJhtF6FY.jpg"
+            data-img-3="https://poolvillaplus.sgp1.digitaloceanspaces.com/2025/06/20240918124314_0v1QfrrcEU.jpg"
+            data-img-4="https://poolvillaplus.sgp1.digitaloceanspaces.com/2025/06/20240918124412_13LqW0uG0U.jpg"
+            data-img-5="https://poolvillaplus.sgp1.digitaloceanspaces.com/2025/06/20240918124253_eGdAsB2B4S.jpg">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=85" alt="บ้านพักพร้อมสระว่ายน้ำกลางคืน">
+            <span class="place-tag">พัทยา</span>
+            <button class="slide prev" type="button" aria-label="รูปก่อนหน้า">
+              <svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button class="slide next" type="button" aria-label="รูปถัดไป">
+              <svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+          <div class="villa-body">
+            <button class="heart" type="button" aria-label="บันทึก CITY-401">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.2-9.1C.9 8.1 3.1 4.5 7.1 4.5c2 0 3.6 1.1 4.9 2.7 1.3-1.6 2.9-2.7 4.9-2.7 4 0 6.2 3.6 4.3 7.4C19 16.4 12 21 12 21Z"/></svg>
+            </button>
+            <h3>PX pool​villa​ pattaya​</h3>
+            <strong>หาดพัทยากลาง</strong>
+            <p>วันเสาร์ <span>฿ 17,900 / 20 คน</span></p>
+            <p>วันอาทิตย์ <span>฿ 12,900 / 20 คน</span></p>
+            <p>เสริมท่านละ <span>฿ 500 / 1 คน</span></p>
+            <ul> 
+              <li><svg viewBox="0 0 24 24"><path d="M4 10 12 4l8 6v10h-5v-6H9v6H4V10Z"/></svg>สูงสุด 30</li>
+              <li><svg viewBox="0 0 24 24"><path d="M4 11h16v8h-2v-2H6v2H4v-8Zm3-6h4a3 3 0 0 1 3 3v2H7V5Zm8 3a3 3 0 0 1 3-3h3v5h-6V8Z"/></svg>7</li>
+              <li><svg viewBox="0 0 24 24"><path d="M7 4a3 3 0 0 1 6 0v6h7v4a6 6 0 0 1-5 5.9V22H9v-2.1A6 6 0 0 1 4 14v-4h7V4a1 1 0 0 0-2 0v1H7V4Z"/></svg>9</li>
+              <li><svg viewBox="0 0 24 24"><path d="M3 17c2 0 2-1 4-1s2 1 4 1 2-1 4-1 2 1 4 1 2-1 2-1M4 13c2.8-4.5 7-6.5 13-6l-2 3 4 1c-4.7.2-8.7 1.2-15 2Zm2 7h12"/></svg>ห่างทะเล 7.6 กม.</li>
+            </ul>
+            <a class="more-link"
+              href="https://www.pattayapartypoolvilla.com/1229/894"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="ดูเพิ่มเติม Celuna Pool Villa">
+              ดูเพิ่มเติม
+            </a>
+          </div>
+        </article>
+
+        <article class="villa-card">
+          <div class="photo-wrap"
+            data-img-1="https://baanpoolvillas.com/wp-content/uploads/2022/12/LINE_ALBUM_The-R2-Poolvilla-Pattaya_221215_27.jpg"
+            data-img-2="https://baanpoolvillas.com/wp-content/uploads/2022/12/LINE_ALBUM_The-R2-Poolvilla-Pattaya_221215_0.jpg"
+            data-img-3="https://baanpoolvillas.com/wp-content/uploads/2022/12/LINE_ALBUM_The-R2-Poolvilla-Pattaya_221215_22.jpg"
+            data-img-4="https://baanpoolvillas.com/wp-content/uploads/2022/12/LINE_ALBUM_The-R2-Poolvilla-Pattaya_221215_23.jpg"
+            data-img-5="https://baanpoolvillas.com/wp-content/uploads/2022/12/LINE_ALBUM_The-R2-Poolvilla-Pattaya_221215_15.jpg">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=85" alt="บ้านพักพร้อมสระว่ายน้ำกลางคืน">
+            <span class="place-tag">พัทยา</span>
+            <button class="slide prev" type="button" aria-label="รูปก่อนหน้า">
+              <svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button class="slide next" type="button" aria-label="รูปถัดไป">
+              <svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+          <div class="villa-body">
+            <button class="heart" type="button" aria-label="บันทึก CITY-401">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.2-9.1C.9 8.1 3.1 4.5 7.1 4.5c2 0 3.6 1.1 4.9 2.7 1.3-1.6 2.9-2.7 4.9-2.7 4 0 6.2 3.6 4.3 7.4C19 16.4 12 21 12 21Z"/></svg>
+            </button>
+            <h3>The R2 Poolvilla​</h3>
+            <strong>หาดนาเกลือ</strong>
+            <p>วันเสาร์ <span>฿ 25,900 / 20 คน</span></p>
+            <p>วันอาทิตย์ <span>฿ 15,900 / 20 คน</span></p>
+            <p>เสริมท่านละ <span>฿ 500 / 1 คน</span></p>
+            <ul> 
+              <li><svg viewBox="0 0 24 24"><path d="M4 10 12 4l8 6v10h-5v-6H9v6H4V10Z"/></svg>สูงสุด 25</li>
+              <li><svg viewBox="0 0 24 24"><path d="M4 11h16v8h-2v-2H6v2H4v-8Zm3-6h4a3 3 0 0 1 3 3v2H7V5Zm8 3a3 3 0 0 1 3-3h3v5h-6V8Z"/></svg>7</li>
+              <li><svg viewBox="0 0 24 24"><path d="M7 4a3 3 0 0 1 6 0v6h7v4a6 6 0 0 1-5 5.9V22H9v-2.1A6 6 0 0 1 4 14v-4h7V4a1 1 0 0 0-2 0v1H7V4Z"/></svg>8</li>
+              <li><svg viewBox="0 0 24 24"><path d="M3 17c2 0 2-1 4-1s2 1 4 1 2-1 4-1 2 1 4 1 2-1 2-1M4 13c2.8-4.5 7-6.5 13-6l-2 3 4 1c-4.7.2-8.7 1.2-15 2Zm2 7h12"/></svg>ห่างทะเล 5 กม.</li>
+            </ul>
+            <a class="more-link"
+              href="https://www.pattayapartypoolvilla.com/1229/1434"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="ดูเพิ่มเติม Celuna Pool Villa">
+              ดูเพิ่มเติม
+            </a>
+          </div>
+        </article>
+
+        <article class="villa-card">
+          <div class="photo-wrap"
+            data-img-1="https://baanpoolvillas.com/wp-content/uploads/2022/10/LINE_ALBUM_%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99-MY-EMERALD%E2%80%8B-Pool-Villa%E2%80%8B_220929_100_w.webp"
+            data-img-2="https://baanpoolvillas.com/wp-content/uploads/2022/10/LINE_ALBUM_%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99-MY-EMERALD%E2%80%8B-Pool-Villa%E2%80%8B_220929_21_w.webp"
+            data-img-3="https://baanpoolvillas.com/wp-content/uploads/2022/10/LINE_ALBUM_%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99-MY-EMERALD%E2%80%8B-Pool-Villa%E2%80%8B_220929_80_w.webp"
+            data-img-4="https://baanpoolvillas.com/wp-content/uploads/2022/10/LINE_ALBUM_%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99-MY-EMERALD%E2%80%8B-Pool-Villa%E2%80%8B_220929_54_w.webp"
+            data-img-5="https://baanpoolvillas.com/wp-content/uploads/2022/10/LINE_ALBUM_%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99-MY-EMERALD%E2%80%8B-Pool-Villa%E2%80%8B_220929_8_w.webp">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=85" alt="บ้านพักพร้อมสระว่ายน้ำกลางคืน">
+            <span class="place-tag">พัทยา</span>
+            <button class="slide prev" type="button" aria-label="รูปก่อนหน้า">
+              <svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button class="slide next" type="button" aria-label="รูปถัดไป">
+              <svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+          <div class="villa-body">
+            <button class="heart" type="button" aria-label="บันทึก CITY-401">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.2-9.1C.9 8.1 3.1 4.5 7.1 4.5c2 0 3.6 1.1 4.9 2.7 1.3-1.6 2.9-2.7 4.9-2.7 4 0 6.2 3.6 4.3 7.4C19 16.4 12 21 12 21Z"/></svg>
+            </button>
+            <h3>MY EMERALD Pool Villa Pattaya​</h3>
+            <strong>หาดจอมเทียน</strong>
+            <p>วันเสาร์ <span>฿ 29,900 / 24 คน</span></p>
+            <p>วันอาทิตย์ <span>฿ 17,900 / 20 คน</span></p>
+            <p>เสริมท่านละ <span>฿ 500 / 1 คน</span></p>
+            <ul> 
+              <li><svg viewBox="0 0 24 24"><path d="M4 10 12 4l8 6v10h-5v-6H9v6H4V10Z"/></svg>สูงสุด 30</li>
+              <li><svg viewBox="0 0 24 24"><path d="M4 11h16v8h-2v-2H6v2H4v-8Zm3-6h4a3 3 0 0 1 3 3v2H7V5Zm8 3a3 3 0 0 1 3-3h3v5h-6V8Z"/></svg>7</li>
+              <li><svg viewBox="0 0 24 24"><path d="M7 4a3 3 0 0 1 6 0v6h7v4a6 6 0 0 1-5 5.9V22H9v-2.1A6 6 0 0 1 4 14v-4h7V4a1 1 0 0 0-2 0v1H7V4Z"/></svg>7</li>
+              <li><svg viewBox="0 0 24 24"><path d="M3 17c2 0 2-1 4-1s2 1 4 1 2-1 4-1 2 1 4 1 2-1 2-1M4 13c2.8-4.5 7-6.5 13-6l-2 3 4 1c-4.7.2-8.7 1.2-15 2Zm2 7h12"/></svg>ห่างทะเล 3.8 กม.</li>
+            </ul>
+            <a class="more-link"
+              href="https://www.pattayapartypoolvilla.com/1229/1303"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="ดูเพิ่มเติม Celuna Pool Villa">
+              ดูเพิ่มเติม
+            </a>
+          </div>
+        </article>
+
+        <article class="villa-card">
+          <div class="photo-wrap"
+            data-img-1="https://baanpoolvillas.com/wp-content/uploads/2024/05/LINE_ALBUM_%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99-MY-PRIVATE%E2%80%8B-Pool-Villa_%E0%B9%92%E0%B9%94%E0%B9%90%E0%B9%95%E0%B9%91%E0%B9%98_103.jpg"
+            data-img-2="https://baanpoolvillas.com/wp-content/uploads/2024/05/LINE_ALBUM_%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99-MY-PRIVATE%E2%80%8B-Pool-Villa_%E0%B9%92%E0%B9%94%E0%B9%90%E0%B9%95%E0%B9%91%E0%B9%98_96.jpg"
+            data-img-3="https://baanpoolvillas.com/wp-content/uploads/2024/05/LINE_ALBUM_%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99-MY-PRIVATE%E2%80%8B-Pool-Villa_%E0%B9%92%E0%B9%94%E0%B9%90%E0%B9%95%E0%B9%91%E0%B9%98_59.jpg"
+            data-img-4="https://baanpoolvillas.com/wp-content/uploads/2024/05/LINE_ALBUM_%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99-MY-PRIVATE%E2%80%8B-Pool-Villa_%E0%B9%92%E0%B9%94%E0%B9%90%E0%B9%95%E0%B9%91%E0%B9%98_72.jpg"
+            data-img-5="https://baanpoolvillas.com/wp-content/uploads/2024/05/LINE_ALBUM_%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99-MY-PRIVATE%E2%80%8B-Pool-Villa_%E0%B9%92%E0%B9%94%E0%B9%90%E0%B9%95%E0%B9%91%E0%B9%98_26.jpg">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=85" alt="บ้านพักพร้อมสระว่ายน้ำกลางคืน">
+            <span class="place-tag">พัทยา</span>
+            <button class="slide prev" type="button" aria-label="รูปก่อนหน้า">
+              <svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button class="slide next" type="button" aria-label="รูปถัดไป">
+              <svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+          <div class="villa-body">
+            <button class="heart" type="button" aria-label="บันทึก CITY-401">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.2-9.1C.9 8.1 3.1 4.5 7.1 4.5c2 0 3.6 1.1 4.9 2.7 1.3-1.6 2.9-2.7 4.9-2.7 4 0 6.2 3.6 4.3 7.4C19 16.4 12 21 12 21Z"/></svg>
+            </button>
+            <h3>MY PRIVATE Pool Villa Pattaya​</h3>
+            <strong>หาดจอมเทียน</strong>
+            <p>วันเสาร์ <span>฿ 26,900 / 21 คน</span></p>
+            <p>วันอาทิตย์ <span>฿ 15,900 / 21 คน</span></p>
+            <p>เสริมท่านละ <span>฿ 500 / 1 คน</span></p>
+            <ul> 
+              <li><svg viewBox="0 0 24 24"><path d="M4 10 12 4l8 6v10h-5v-6H9v6H4V10Z"/></svg>สูงสุด 30</li>
+              <li><svg viewBox="0 0 24 24"><path d="M4 11h16v8h-2v-2H6v2H4v-8Zm3-6h4a3 3 0 0 1 3 3v2H7V5Zm8 3a3 3 0 0 1 3-3h3v5h-6V8Z"/></svg>7</li>
+              <li><svg viewBox="0 0 24 24"><path d="M7 4a3 3 0 0 1 6 0v6h7v4a6 6 0 0 1-5 5.9V22H9v-2.1A6 6 0 0 1 4 14v-4h7V4a1 1 0 0 0-2 0v1H7V4Z"/></svg>6</li>
+              <li><svg viewBox="0 0 24 24"><path d="M3 17c2 0 2-1 4-1s2 1 4 1 2-1 4-1 2 1 4 1 2-1 2-1M4 13c2.8-4.5 7-6.5 13-6l-2 3 4 1c-4.7.2-8.7 1.2-15 2Zm2 7h12"/></svg>ห่างทะเล 1 กม.</li>
+            </ul>
+            <a class="more-link"
+              href="https://www.pattayapartypoolvilla.com/1229/2194"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="ดูเพิ่มเติม Celuna Pool Villa">
+              ดูเพิ่มเติม
+            </a>
+          </div>
+        </article>
+
+        <article class="villa-card">
+          <div class="photo-wrap"
+            data-img-1="https://baanpoolvillas.com/wp-content/uploads/2025/09/DJI_20250226141753_0269_D-scaled.webp"
+            data-img-2="https://baanpoolvillas.com/wp-content/uploads/2025/09/DSC_7819-2-scaled.webp"
+            data-img-3="https://baanpoolvillas.com/wp-content/uploads/2025/09/DSC_8249-scaled.webp"
+            data-img-4="https://baanpoolvillas.com/wp-content/uploads/2025/09/DSC_7951-scaled.webp"
+            data-img-5="https://baanpoolvillas.com/wp-content/uploads/2025/09/DSC_8012-scaled.webp">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=85" alt="บ้านพักพร้อมสระว่ายน้ำกลางคืน">
+            <span class="place-tag">พัทยา</span>
+            <button class="slide prev" type="button" aria-label="รูปก่อนหน้า">
+              <svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button class="slide next" type="button" aria-label="รูปถัดไป">
+              <svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+          <div class="villa-body">
+            <button class="heart" type="button" aria-label="บันทึก CITY-401">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.2-9.1C.9 8.1 3.1 4.5 7.1 4.5c2 0 3.6 1.1 4.9 2.7 1.3-1.6 2.9-2.7 4.9-2.7 4 0 6.2 3.6 4.3 7.4C19 16.4 12 21 12 21Z"/></svg>
+            </button>
+            <h3>Villa De Moon​</h3>
+            <strong>หาดนาจอมเทียน</strong>
+            <p>วันเสาร์ <span>฿ 23,900 / 18 คน</span></p>
+            <p>วันอาทิตย์ <span>฿ 11,900 / 18 คน</span></p>
+            <p>เสริมท่านละ <span>฿ 500 / 1 คน</span></p>
+            <ul> 
+              <li><svg viewBox="0 0 24 24"><path d="M4 10 12 4l8 6v10h-5v-6H9v6H4V10Z"/></svg>สูงสุด 30</li>
+              <li><svg viewBox="0 0 24 24"><path d="M4 11h16v8h-2v-2H6v2H4v-8Zm3-6h4a3 3 0 0 1 3 3v2H7V5Zm8 3a3 3 0 0 1 3-3h3v5h-6V8Z"/></svg>7</li>
+              <li><svg viewBox="0 0 24 24"><path d="M7 4a3 3 0 0 1 6 0v6h7v4a6 6 0 0 1-5 5.9V22H9v-2.1A6 6 0 0 1 4 14v-4h7V4a1 1 0 0 0-2 0v1H7V4Z"/></svg>8</li>
+              <li><svg viewBox="0 0 24 24"><path d="M3 17c2 0 2-1 4-1s2 1 4 1 2-1 4-1 2 1 4 1 2-1 2-1M4 13c2.8-4.5 7-6.5 13-6l-2 3 4 1c-4.7.2-8.7 1.2-15 2Zm2 7h12"/></svg>ห่างทะเล 7 กม.</li>
+            </ul>
+            <a class="more-link"
+              href="https://www.pattayapartypoolvilla.com/1229/2584"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="ดูเพิ่มเติม Celuna Pool Villa">
+              ดูเพิ่มเติม
+            </a>
+          </div>
+        </article>
+
+        <article class="villa-card">
+          <div class="photo-wrap"
+            data-img-1="https://baanpoolvillas.com/wp-content/uploads/2024/02/LINE_ALBUM_Lunlana-Beach-Poolvilla-21266_%E0%B9%92%E0%B9%93%E0%B9%91%E0%B9%92%E0%B9%90%E0%B9%94_131-1.jpg"
+            data-img-2="https://baanpoolvillas.com/wp-content/uploads/2024/02/LINE_ALBUM_Lunlana-Beach-Poolvilla-21266_%E0%B9%92%E0%B9%93%E0%B9%91%E0%B9%92%E0%B9%90%E0%B9%94_139.jpg"
+            data-img-3="https://baanpoolvillas.com/wp-content/uploads/2024/02/LINE_ALBUM_Lunlana-Beach-Poolvilla-21266_%E0%B9%92%E0%B9%93%E0%B9%91%E0%B9%92%E0%B9%90%E0%B9%94_91.jpg"
+            data-img-4="https://baanpoolvillas.com/wp-content/uploads/2024/02/LINE_ALBUM_Lunlana-Beach-Poolvilla-21266_%E0%B9%92%E0%B9%93%E0%B9%91%E0%B9%92%E0%B9%90%E0%B9%94_98.jpg"
+            data-img-5="https://baanpoolvillas.com/wp-content/uploads/2024/02/LINE_ALBUM_Lunlana-Beach-Poolvilla-21266_%E0%B9%92%E0%B9%93%E0%B9%91%E0%B9%92%E0%B9%90%E0%B9%94_10.jpg">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=85" alt="บ้านพักพร้อมสระว่ายน้ำกลางคืน">
+            <span class="place-tag">พัทยา</span>
+            <button class="slide prev" type="button" aria-label="รูปก่อนหน้า">
+              <svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button class="slide next" type="button" aria-label="รูปถัดไป">
+              <svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+          <div class="villa-body">
+            <button class="heart" type="button" aria-label="บันทึก CITY-401">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.2-9.1C.9 8.1 3.1 4.5 7.1 4.5c2 0 3.6 1.1 4.9 2.7 1.3-1.6 2.9-2.7 4.9-2.7 4 0 6.2 3.6 4.3 7.4C19 16.4 12 21 12 21Z"/></svg>
+            </button>
+            <h3>lunlana ocean beach</h3>
+            <strong>หาดบ้านอำเภอ</strong>
+            <p>วันเสาร์ <span>฿ 37,900 / 17 คน</span></p>
+            <p>วันอาทิตย์ <span>฿ 21,900 / 17 คน</span></p>
+            <p>เสริมท่านละ <span>฿ 500 / 1 คน</span></p>
+            <ul> 
+              <li><svg viewBox="0 0 24 24"><path d="M4 10 12 4l8 6v10h-5v-6H9v6H4V10Z"/></svg>สูงสุด 25</li>
+              <li><svg viewBox="0 0 24 24"><path d="M4 11h16v8h-2v-2H6v2H4v-8Zm3-6h4a3 3 0 0 1 3 3v2H7V5Zm8 3a3 3 0 0 1 3-3h3v5h-6V8Z"/></svg>7</li>
+              <li><svg viewBox="0 0 24 24"><path d="M7 4a3 3 0 0 1 6 0v6h7v4a6 6 0 0 1-5 5.9V22H9v-2.1A6 6 0 0 1 4 14v-4h7V4a1 1 0 0 0-2 0v1H7V4Z"/></svg>7</li>
+              <li><svg viewBox="0 0 24 24"><path d="M3 17c2 0 2-1 4-1s2 1 4 1 2-1 4-1 2 1 4 1 2-1 2-1M4 13c2.8-4.5 7-6.5 13-6l-2 3 4 1c-4.7.2-8.7 1.2-15 2Zm2 7h12"/></svg>ติดทะเล.</li>
+            </ul>
+            <a class="more-link"
+              href="https://www.pattayapartypoolvilla.com/1229/2627"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="ดูเพิ่มเติม Celuna Pool Villa">
+              ดูเพิ่มเติม
+            </a>
+          </div>
+        </article>
+
+        <article class="villa-card">
+          <div class="photo-wrap"
+            data-img-1="https://www.poolvilla-pattaya.com/wp-content/uploads/2025/06/LINE_ALBUM_%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99-Ralph-7-%E0%B8%99%E0%B8%AD%E0%B8%99%E0%B8%84%E0%B9%88%E0%B8%B0_250610_194-1-1024x682.webp"
+            data-img-2="https://www.poolvilla-pattaya.com/wp-content/uploads/2025/06/LINE_ALBUM_%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99-Ralph-7-%E0%B8%99%E0%B8%AD%E0%B8%99%E0%B8%84%E0%B9%88%E0%B8%B0_250610_188-jpg.webp"
+            data-img-3="https://www.poolvilla-pattaya.com/wp-content/uploads/2025/06/LINE_ALBUM_%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99-Ralph-7-%E0%B8%99%E0%B8%AD%E0%B8%99%E0%B8%84%E0%B9%88%E0%B8%B0_250610_158-jpg.webp"
+            data-img-4="https://www.poolvilla-pattaya.com/wp-content/uploads/2025/06/LINE_ALBUM_%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99-Ralph-7-%E0%B8%99%E0%B8%AD%E0%B8%99%E0%B8%84%E0%B9%88%E0%B8%B0_250610_83-jpg.webp"
+            data-img-5="https://www.poolvilla-pattaya.com/wp-content/uploads/2025/06/LINE_ALBUM_%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99-Ralph-7-%E0%B8%99%E0%B8%AD%E0%B8%99%E0%B8%84%E0%B9%88%E0%B8%B0_250610_91-jpg.webp">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=85" alt="บ้านพักพร้อมสระว่ายน้ำกลางคืน">
+            <span class="place-tag">พัทยา</span>
+            <button class="slide prev" type="button" aria-label="รูปก่อนหน้า">
+              <svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button class="slide next" type="button" aria-label="รูปถัดไป">
+              <svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+          <div class="villa-body">
+            <button class="heart" type="button" aria-label="บันทึก CITY-401">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.2-9.1C.9 8.1 3.1 4.5 7.1 4.5c2 0 3.6 1.1 4.9 2.7 1.3-1.6 2.9-2.7 4.9-2.7 4 0 6.2 3.6 4.3 7.4C19 16.4 12 21 12 21Z"/></svg>
+            </button>
+            <h3>Ralph</h3>
+            <strong>หาดนาจอมเทียน</strong>
+            <p>วันเสาร์ <span>฿ 23,900 / 20 คน</span></p>
+            <p>วันอาทิตย์ <span>฿ 12,900 / 20 คน</span></p>
+            <p>เสริมท่านละ <span>฿ 500 / 1 คน</span></p>
+            <ul> 
+              <li><svg viewBox="0 0 24 24"><path d="M4 10 12 4l8 6v10h-5v-6H9v6H4V10Z"/></svg>สูงสุด 25</li>
+              <li><svg viewBox="0 0 24 24"><path d="M4 11h16v8h-2v-2H6v2H4v-8Zm3-6h4a3 3 0 0 1 3 3v2H7V5Zm8 3a3 3 0 0 1 3-3h3v5h-6V8Z"/></svg>7</li>
+              <li><svg viewBox="0 0 24 24"><path d="M7 4a3 3 0 0 1 6 0v6h7v4a6 6 0 0 1-5 5.9V22H9v-2.1A6 6 0 0 1 4 14v-4h7V4a1 1 0 0 0-2 0v1H7V4Z"/></svg>6</li>
+              <li><svg viewBox="0 0 24 24"><path d="M3 17c2 0 2-1 4-1s2 1 4 1 2-1 4-1 2 1 4 1 2-1 2-1M4 13c2.8-4.5 7-6.5 13-6l-2 3 4 1c-4.7.2-8.7 1.2-15 2Zm2 7h12"/></svg>ห่างทะเล 5.5 กม.</li>
+            </ul>
+            <a class="more-link"
+              href="https://www.pattayapartypoolvilla.com/1229/2695"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="ดูเพิ่มเติม Celuna Pool Villa">
+              ดูเพิ่มเติม
+            </a>
+          </div>
+        </article>
+
+        <article class="villa-card">
+          <div class="photo-wrap"
+            data-img-1="https://scontent.futp1-2.fna.fbcdn.net/v/t39.30808-6/684563344_1583956767064988_5420201358291649385_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeEy3qBNfL_J27sASsVinafhR7XpS15xlq1HtelLXnGWrXQiT6hcvMuWARXQiFqHZPFa5UKY1wO1ppMd9NZfrDfI&_nc_ohc=k7CQSFuft4AQ7kNvwGndwh2&_nc_oc=Adp_s93QTHqnyhJIY4NwbhuJUW9oQeFZzW8tFb5PV7Y2-s4IxEZJMLLRmu4PjsDQnK7rxK0nw4sfdYB6PZCDEBbu&_nc_zt=23&_nc_ht=scontent.futp1-2.fna&_nc_gid=Gbu4xbHXIB6pyY0pXkuj9A&_nc_ss=7b2a8&oh=00_Af7lZk_p_F61enkwtPtRzCai9v02CSYwn_1HpIp45XDlzQ&oe=69FA11A0"
+            data-img-2="https://scontent.futp1-1.fna.fbcdn.net/v/t39.30808-6/684563336_1583957993731532_1838650250829721484_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeHNstxcsXtlm6ii7Q5J9ShgsqtHYjm744-yq0diObvjj3LFJPl2W_uNzqSIt9uMBMzvBxK37OQPsGIK0JyN2EW1&_nc_ohc=sHZ5GGTleiUQ7kNvwGoeN8d&_nc_oc=AdrSvnUP25dx9qJXJHj6h2ppHph4AUO1Mp4zdh5bn8BCE1DVPxrWrej1sYwmNYtzK4HGZKBzCPqD02xqS10EAzhr&_nc_zt=23&_nc_ht=scontent.futp1-1.fna&_nc_gid=4jKSQq18TnNqiEB-RvCgQQ&_nc_ss=7b2a8&oh=00_Af7nejbc1Om3YEw1DduGgIP4it8bGGG6igJk_waSbAifGw&oe=69FA1153"
+            data-img-3="https://scontent.futp1-2.fna.fbcdn.net/v/t39.30808-6/684287897_1583959650398033_8618915678204799031_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeEs9FmmgSstf46oibUV9jpawcncmI7KS4jBydyYjspLiBWjTA3aGfelC2pVJ5t1cXslkww4fKeCR3EPq4nOHB29&_nc_ohc=1IP6aWu0KrgQ7kNvwG1EFAD&_nc_oc=Adox5ufQBMNzDz2Pxylkpj96yrOeYWh35pnaKuIugnfuaEKlKcuHx0CskPSEVAhwKykd50iSkmdnauoZ26lkG45q&_nc_zt=23&_nc_ht=scontent.futp1-2.fna&_nc_gid=DD8DZ6CVohCCtMlvLh_VYA&_nc_ss=7b2a8&oh=00_Af4AisAS-jSZRa0gYBe3iarQm6DNPDvV9Q6yjfg52LtAaA&oe=69FA3CFF"
+            data-img-4="https://scontent.futp1-2.fna.fbcdn.net/v/t39.30808-6/684289762_1583956990398299_7427184897407989541_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeG5FeAiBtcCLU4MMf1T2IObrM_wO63W53Ssz_A7rdbndBMS1a1Qk0khiORD3neKqAiZCDKUUDOmGP35othqpVQI&_nc_ohc=-a5keB18a0sQ7kNvwHef-O7&_nc_oc=AdqMyB2wJi4Hun0AvgwqA-ti4StarQkNkOZ2ByRK6crFo8KYXLEnQJMD8vts_kauYJwGB0I0QXyB14YP_caIboM0&_nc_zt=23&_nc_ht=scontent.futp1-2.fna&_nc_gid=NxNJGxrnq2SqnJf2gW6qFw&_nc_ss=7b2a8&oh=00_Af4yH02KRqfVeRfzlnC7jtnMTvEM4Z3OlhxnfX2Kw3eXNQ&oe=69FA27E7"
+            data-img-5="https://scontent.futp1-2.fna.fbcdn.net/v/t39.30808-6/683286627_1583958713731460_8084156971430193430_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeHo9YogS-9Ap_Ktbu549Nuv_Vvy4amLbaj9W_LhqYttqD4b1lZtC423pptprH_kJhQqtLUuGS1uANFevX2YrTKE&_nc_ohc=1x4QMZMhx2IQ7kNvwFz2OVV&_nc_oc=AdpLeBO4Atm7bqJ3fW4tUuHTSDm4OGJdZOQiH5Yo8iujnydT-nGiOrXNEznSFzbvppNB84jZKBQkx5tDd7SLbHES&_nc_zt=23&_nc_ht=scontent.futp1-2.fna&_nc_gid=xrnIsox9lGEoclHR_YIrHQ&_nc_ss=7b2a8&oh=00_Af6q8NswV1VN_LlKNWgx3FrVC6oRrkuorMT5aeQLljvQig&oe=69FA4554">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=85" alt="บ้านพักพร้อมสระว่ายน้ำกลางคืน">
+            <span class="place-tag">พัทยา</span>
+            <button class="slide prev" type="button" aria-label="รูปก่อนหน้า">
+              <svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button class="slide next" type="button" aria-label="รูปถัดไป">
+              <svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+          <div class="villa-body">
+            <button class="heart" type="button" aria-label="บันทึก CITY-401">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.2-9.1C.9 8.1 3.1 4.5 7.1 4.5c2 0 3.6 1.1 4.9 2.7 1.3-1.6 2.9-2.7 4.9-2.7 4 0 6.2 3.6 4.3 7.4C19 16.4 12 21 12 21Z"/></svg>
+            </button>
+            <h3>Muse</h3>
+            <strong>หาดนาจอมเทียน</strong>
+            <p>วันเสาร์ <span>฿ 21,900 / 20 คน</span></p>
+            <p>วันอาทิตย์ <span>฿ 11,900 / 20 คน</span></p>
+            <p>เสริมท่านละ <span>฿ 500 / 1 คน</span></p>
+            <ul> 
+              <li><svg viewBox="0 0 24 24"><path d="M4 10 12 4l8 6v10h-5v-6H9v6H4V10Z"/></svg>สูงสุด 30</li>
+              <li><svg viewBox="0 0 24 24"><path d="M4 11h16v8h-2v-2H6v2H4v-8Zm3-6h4a3 3 0 0 1 3 3v2H7V5Zm8 3a3 3 0 0 1 3-3h3v5h-6V8Z"/></svg>7</li>
+              <li><svg viewBox="0 0 24 24"><path d="M7 4a3 3 0 0 1 6 0v6h7v4a6 6 0 0 1-5 5.9V22H9v-2.1A6 6 0 0 1 4 14v-4h7V4a1 1 0 0 0-2 0v1H7V4Z"/></svg>6</li>
+              <li><svg viewBox="0 0 24 24"><path d="M3 17c2 0 2-1 4-1s2 1 4 1 2-1 4-1 2 1 4 1 2-1 2-1M4 13c2.8-4.5 7-6.5 13-6l-2 3 4 1c-4.7.2-8.7 1.2-15 2Zm2 7h12"/></svg>ห่างทะเล 7.4 กม.</li>
+            </ul>
+            <a class="more-link"
+              href="https://www.pattayapartypoolvilla.com/1229/3090"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="ดูเพิ่มเติม Celuna Pool Villa">
+              ดูเพิ่มเติม
+            </a>
+          </div>
+        </article>
+
+        <article class="villa-card">
+          <div class="photo-wrap"
+            data-img-1="https://www.poolvilla-pattaya.com/wp-content/uploads/2024/01/LINE_ALBUM_Vida-8-%E0%B8%AB%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%99%E0%B8%AD%E0%B8%99_%E0%B9%92%E0%B9%94%E0%B9%90%E0%B9%91%E0%B9%91%E0%B9%97_98-jpg.webp"
+            data-img-2="https://www.poolvilla-pattaya.com/wp-content/uploads/2024/01/LINE_ALBUM_Vida-8-%E0%B8%AB%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%99%E0%B8%AD%E0%B8%99_%E0%B9%92%E0%B9%94%E0%B9%90%E0%B9%91%E0%B9%91%E0%B9%97_78-jpg.webp"
+            data-img-3="https://www.poolvilla-pattaya.com/wp-content/uploads/2024/01/LINE_ALBUM_Vida-8-%E0%B8%AB%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%99%E0%B8%AD%E0%B8%99_%E0%B9%92%E0%B9%94%E0%B9%90%E0%B9%91%E0%B9%91%E0%B9%97_69-jpg.webp"
+            data-img-4="https://www.poolvilla-pattaya.com/wp-content/uploads/2024/01/LINE_ALBUM_Vida-8-%E0%B8%AB%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%99%E0%B8%AD%E0%B8%99_%E0%B9%92%E0%B9%94%E0%B9%90%E0%B9%91%E0%B9%91%E0%B9%97_59-jpg.webp"
+            data-img-5="https://www.poolvilla-pattaya.com/wp-content/uploads/2024/01/LINE_ALBUM_Vida-8-%E0%B8%AB%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%99%E0%B8%AD%E0%B8%99_%E0%B9%92%E0%B9%94%E0%B9%90%E0%B9%91%E0%B9%91%E0%B9%97_6-1-jpg.webp">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=85" alt="บ้านพักพร้อมสระว่ายน้ำกลางคืน">
+            <span class="place-tag">พัทยา</span>
+            <button class="slide prev" type="button" aria-label="รูปก่อนหน้า">
+              <svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button class="slide next" type="button" aria-label="รูปถัดไป">
+              <svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+          <div class="villa-body">
+            <button class="heart" type="button" aria-label="บันทึก CITY-401">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.2-9.1C.9 8.1 3.1 4.5 7.1 4.5c2 0 3.6 1.1 4.9 2.7 1.3-1.6 2.9-2.7 4.9-2.7 4 0 6.2 3.6 4.3 7.4C19 16.4 12 21 12 21Z"/></svg>
+            </button>
+            <h3>Vida</h3>
+            <strong>หาดบางเสร่</strong>
+            <p>วันเสาร์ <span>฿ 29,900 / 20 คน</span></p>
+            <p>วันอาทิตย์ <span>฿ 16,900 / 20 คน</span></p>
+            <p>เสริมท่านละ <span>฿ 500 / 1 คน</span></p>
+            <ul> 
+              <li><svg viewBox="0 0 24 24"><path d="M4 10 12 4l8 6v10h-5v-6H9v6H4V10Z"/></svg>สูงสุด 40</li>
+              <li><svg viewBox="0 0 24 24"><path d="M4 11h16v8h-2v-2H6v2H4v-8Zm3-6h4a3 3 0 0 1 3 3v2H7V5Zm8 3a3 3 0 0 1 3-3h3v5h-6V8Z"/></svg>8</li>
+              <li><svg viewBox="0 0 24 24"><path d="M7 4a3 3 0 0 1 6 0v6h7v4a6 6 0 0 1-5 5.9V22H9v-2.1A6 6 0 0 1 4 14v-4h7V4a1 1 0 0 0-2 0v1H7V4Z"/></svg>10</li>
+              <li><svg viewBox="0 0 24 24"><path d="M3 17c2 0 2-1 4-1s2 1 4 1 2-1 4-1 2 1 4 1 2-1 2-1M4 13c2.8-4.5 7-6.5 13-6l-2 3 4 1c-4.7.2-8.7 1.2-15 2Zm2 7h12"/></svg>ห่างทะเล 1 กม.</li>
+            </ul>
+            <a class="more-link"
+              href="https://www.pattayapartypoolvilla.com/1229/1934"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="ดูเพิ่มเติม Celuna Pool Villa">
+              ดูเพิ่มเติม
+            </a>
+          </div>
+        </article>
+        
+        <article class="villa-card">
+          <div class="photo-wrap"
+            data-img-1="https://poolvillakp-pattaya.com/wp-content/uploads/2025/07/20241203102301_lYz5ktbLWu.jpg"
+            data-img-2="https://poolvillakp-pattaya.com/wp-content/uploads/2025/07/20241203102323_GKPNbTPoKh.jpg"
+            data-img-3="https://poolvillakp-pattaya.com/wp-content/uploads/2025/07/20241203102343_EeDP4g8RJq.jpg"
+            data-img-4="https://poolvillakp-pattaya.com/wp-content/uploads/2025/07/20241203102505_cgt0F1bnvZ.jpg"
+            data-img-5="https://poolvillakp-pattaya.com/wp-content/uploads/2025/07/20241203102534_oPbc3LKmXR.jpg">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=85" alt="บ้านพักพร้อมสระว่ายน้ำกลางคืน">
+            <span class="place-tag">พัทยา</span>
+            <button class="slide prev" type="button" aria-label="รูปก่อนหน้า">
+              <svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button class="slide next" type="button" aria-label="รูปถัดไป">
+              <svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+          <div class="villa-body">
+            <button class="heart" type="button" aria-label="บันทึก CITY-401">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.2-9.1C.9 8.1 3.1 4.5 7.1 4.5c2 0 3.6 1.1 4.9 2.7 1.3-1.6 2.9-2.7 4.9-2.7 4 0 6.2 3.6 4.3 7.4C19 16.4 12 21 12 21Z"/></svg>
+            </button>
+            <h3>Center point</h3>
+            <strong>หาดจอมเทียน</strong>
+            <p>วันเสาร์ <span>฿ 29,900 / 24 คน</span></p>
+            <p>วันอาทิตย์ <span>฿ 20,900 / 24 คน</span></p>
+            <p>เสริมท่านละ <span>฿ 500 / 1 คน</span></p>
+            <ul> 
+              <li><svg viewBox="0 0 24 24"><path d="M4 10 12 4l8 6v10h-5v-6H9v6H4V10Z"/></svg>สูงสุด 35</li>
+              <li><svg viewBox="0 0 24 24"><path d="M4 11h16v8h-2v-2H6v2H4v-8Zm3-6h4a3 3 0 0 1 3 3v2H7V5Zm8 3a3 3 0 0 1 3-3h3v5h-6V8Z"/></svg>8</li>
+              <li><svg viewBox="0 0 24 24"><path d="M7 4a3 3 0 0 1 6 0v6h7v4a6 6 0 0 1-5 5.9V22H9v-2.1A6 6 0 0 1 4 14v-4h7V4a1 1 0 0 0-2 0v1H7V4Z"/></svg>9</li>
+              <li><svg viewBox="0 0 24 24"><path d="M3 17c2 0 2-1 4-1s2 1 4 1 2-1 4-1 2 1 4 1 2-1 2-1M4 13c2.8-4.5 7-6.5 13-6l-2 3 4 1c-4.7.2-8.7 1.2-15 2Zm2 7h12"/></svg>ห่างทะเล 160 ม.</li>
+            </ul>
+            <a class="more-link"
+              href="https://www.pattayapartypoolvilla.com/1229/2455"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="ดูเพิ่มเติม Celuna Pool Villa">
+              ดูเพิ่มเติม
+            </a>
+          </div>
+        </article>
+
+        <article class="villa-card">
+          <div class="photo-wrap"
+            data-img-1="https://www.poolvilla-pattaya.com/wp-content/uploads/2025/06/LINE_ALBUM_Emquartier-8-%E0%B8%99%E0%B8%AD%E0%B8%99-28-%E0%B8%84%E0%B8%99-%E0%B8%84%E0%B9%88%E0%B8%B0_250610_3-1-1024x635.webp"
+            data-img-2="https://www.poolvilla-pattaya.com/wp-content/uploads/2025/06/LINE_ALBUM_Emquartier-8-%E0%B8%99%E0%B8%AD%E0%B8%99-28-%E0%B8%84%E0%B8%99-%E0%B8%84%E0%B9%88%E0%B8%B0_250610_4-jpg.webp"
+            data-img-3="https://www.poolvilla-pattaya.com/wp-content/uploads/2025/06/LINE_ALBUM_Emquartier-8-%E0%B8%99%E0%B8%AD%E0%B8%99-28-%E0%B8%84%E0%B8%99-%E0%B8%84%E0%B9%88%E0%B8%B0_250610_172-jpg.webp"
+            data-img-4="https://www.poolvilla-pattaya.com/wp-content/uploads/2025/06/LINE_ALBUM_Emquartier-8-%E0%B8%99%E0%B8%AD%E0%B8%99-28-%E0%B8%84%E0%B8%99-%E0%B8%84%E0%B9%88%E0%B8%B0_250610_177-jpg.webp"
+            data-img-5="https://www.poolvilla-pattaya.com/wp-content/uploads/2025/06/LINE_ALBUM_Emquartier-8-%E0%B8%99%E0%B8%AD%E0%B8%99-28-%E0%B8%84%E0%B8%99-%E0%B8%84%E0%B9%88%E0%B8%B0_250610_156-jpg.webp">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=85" alt="บ้านพักพร้อมสระว่ายน้ำกลางคืน">
+            <span class="place-tag">พัทยา</span>
+            <button class="slide prev" type="button" aria-label="รูปก่อนหน้า">
+              <svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button class="slide next" type="button" aria-label="รูปถัดไป">
+              <svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+          <div class="villa-body">
+            <button class="heart" type="button" aria-label="บันทึก CITY-401">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.2-9.1C.9 8.1 3.1 4.5 7.1 4.5c2 0 3.6 1.1 4.9 2.7 1.3-1.6 2.9-2.7 4.9-2.7 4 0 6.2 3.6 4.3 7.4C19 16.4 12 21 12 21Z"/></svg>
+            </button>
+            <h3>Emquartier</h3>
+            <strong>หาดนาจอมเทียน</strong>
+            <p>วันเสาร์ <span>฿ 32,900 / 28 คน</span></p>
+            <p>วันอาทิตย์ <span>฿ 18,900 / 28 คน</span></p>
+            <p>เสริมท่านละ <span>฿ 500 / 1 คน</span></p>
+            <ul> 
+              <li><svg viewBox="0 0 24 24"><path d="M4 10 12 4l8 6v10h-5v-6H9v6H4V10Z"/></svg>สูงสุด 40</li>
+              <li><svg viewBox="0 0 24 24"><path d="M4 11h16v8h-2v-2H6v2H4v-8Zm3-6h4a3 3 0 0 1 3 3v2H7V5Zm8 3a3 3 0 0 1 3-3h3v5h-6V8Z"/></svg>8</li>
+              <li><svg viewBox="0 0 24 24"><path d="M7 4a3 3 0 0 1 6 0v6h7v4a6 6 0 0 1-5 5.9V22H9v-2.1A6 6 0 0 1 4 14v-4h7V4a1 1 0 0 0-2 0v1H7V4Z"/></svg>8</li>
+              <li><svg viewBox="0 0 24 24"><path d="M3 17c2 0 2-1 4-1s2 1 4 1 2-1 4-1 2 1 4 1 2-1 2-1M4 13c2.8-4.5 7-6.5 13-6l-2 3 4 1c-4.7.2-8.7 1.2-15 2Zm2 7h12"/></svg>ห่างทะเล 5.5 กม.</li>
+            </ul>
+            <a class="more-link"
+              href="https://www.pattayapartypoolvilla.com/1229/2645"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="ดูเพิ่มเติม Celuna Pool Villa">
+              ดูเพิ่มเติม
+            </a>
+          </div>
+        </article>
+
+      
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <span>สร้างโดยแบงค์</span>
+    <p>Bankkiizz</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
